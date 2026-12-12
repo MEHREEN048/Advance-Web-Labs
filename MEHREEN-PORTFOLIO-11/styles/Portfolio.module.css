@@ -1,0 +1,283 @@
+.container {
+  min-height: 100vh;
+  background-color: #0d1117;
+  color: #e6edf3;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  display: flex;
+  flex-direction: column;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.2rem 8%;
+  background: rgba(13, 17, 23, 0.9);
+  border-bottom: 1px solid #30363d;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.logo {
+  font-family: monospace;
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #38bdf8;
+  text-decoration: none;
+}
+
+.navLinks {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.navLinks a {
+  color: #c9d1d9;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+
+.navLinks a:hover {
+  color: #38bdf8;
+}
+
+.hero {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 4rem 1.5rem;
+  background: linear-gradient(rgba(13, 17, 23, 0.82), rgba(13, 17, 23, 0.92)),
+              url('/hero-bg.jpg') center/cover no-repeat;
+}
+
+.heroContent {
+  max-width: 750px;
+}
+
+.badge {
+  display: inline-block;
+  font-family: monospace;
+  background: rgba(56, 189, 248, 0.15);
+  color: #38bdf8;
+  padding: 0.4rem 0.9rem;
+  border-radius: 20px;
+  border: 1px solid #38bdf8;
+  margin-bottom: 1rem;
+  font-size: 0.9rem;
+}
+
+.heroTitle {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+  line-height: 1.2;
+}
+
+.heroSubtitle {
+  font-size: 1.15rem;
+  color: #8b949e;
+  margin-bottom: 2rem;
+  line-height: 1.6;
+}
+
+.ctaGroup {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.primaryBtn, .secondaryBtn {
+  padding: 0.8rem 1.6rem;
+  border-radius: 6px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: transform 0.2s;
+}
+
+.primaryBtn {
+  background-color: #38bdf8;
+  color: #0d1117;
+}
+
+.secondaryBtn {
+  border: 1px solid #30363d;
+  color: #e6edf3;
+}
+
+.primaryBtn:hover, .secondaryBtn:hover {
+  transform: translateY(-2px);
+}
+
+.main {
+  flex: 1;
+  max-width: 1000px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 3rem 1.5rem;
+}
+
+.pageTitle {
+  font-size: 2.2rem;
+  border-bottom: 2px solid #30363d;
+  padding-bottom: 0.5rem;
+  margin-bottom: 2rem;
+  color: #38bdf8;
+}
+
+.aboutGrid {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  gap: 2.5rem;
+  align-items: start;
+}
+
+.profileImg {
+  width: 220px;
+  height: 220px;
+  border-radius: 12px;
+  object-fit: cover;
+  border: 2px solid #38bdf8;
+}
+
+.skillsGrid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.7rem;
+  margin-top: 1rem;
+}
+
+.skillTag {
+  background: #161b22;
+  border: 1px solid #30363d;
+  padding: 0.4rem 0.9rem;
+  border-radius: 6px;
+  font-family: monospace;
+  color: #10b981;
+}
+
+.projectsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+}
+
+.card {
+  background: #161b22;
+  border: 1px solid #30363d;
+  border-radius: 10px;
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.card h3 {
+  margin-top: 0;
+  color: #f0f6fc;
+}
+
+.card p {
+  color: #8b949e;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+.techRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 1rem 0;
+}
+
+.techPill {
+  font-size: 0.75rem;
+  background: rgba(56, 189, 248, 0.1);
+  color: #38bdf8;
+  padding: 0.25rem 0.6rem;
+  border-radius: 4px;
+  font-family: monospace;
+}
+
+.cardLinks {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.cardLinks a {
+  color: #10b981;
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+  max-width: 550px;
+}
+
+.inputGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.inputGroup input, .inputGroup textarea {
+  padding: 0.8rem;
+  border-radius: 6px;
+  border: 1px solid #30363d;
+  background: #161b22;
+  color: #e6edf3;
+  font-size: 1rem;
+}
+
+.submitBtn {
+  padding: 0.9rem;
+  background: #10b981;
+  color: #0d1117;
+  font-weight: bold;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+.statusMsg {
+  margin-top: 1rem;
+  color: #38bdf8;
+  font-family: monospace;
+}
+
+.footer {
+  text-align: center;
+  padding: 1.5rem;
+  border-top: 1px solid #30363d;
+  color: #8b949e;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 768px) {
+  .heroTitle {
+    font-size: 2.1rem;
+  }
+  .aboutGrid {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+  .profileImg {
+    margin: 0 auto;
+  }
+  .skillsGrid {
+    justify-content: center;
+  }
+  .navbar {
+    flex-direction: column;
+    gap: 0.8rem;
+  }
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "id": "recipe-app",
+    "title": "Cross-Platform Recipe App",
+    "description": "A mobile application built with Flutter featuring dynamic recipe filtering, clean UI components, and state management.",
+    "tech": ["Flutter", "Dart", "Git"],
+    "github": "https://github.com/MEHREEN048/RECIPE-APP",
+    "demo": "#"
+  },
+  {
+    "id": "romania-astar",
+    "title": "A* Pathfinding Visualizer (Romania Map)",
+    "description": "An Artificial Intelligence lab implementation comparing Straight-Line Distance and Minimum-Hop heuristics to find optimal routes.",
+    "tech": ["Python", "AI Algorithms", "Heuristics"],
+    "github": "https://github.com",
+    "demo": "#"
+  },
+  {
+    "id": "next-portfolio",
+    "title": "Next.js Static & API Portfolio",
+    "description": "A responsive developer portfolio utilizing Static Site Generation (SSG), CSS Modules, and serverless API routes.",
+    "tech": ["Next.js", "React", "CSS Modules", "Node.js"],
+    "github": "https://github.com",
+    "demo": "#"
+  }
+]
